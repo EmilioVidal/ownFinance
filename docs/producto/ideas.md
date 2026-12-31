@@ -8,7 +8,7 @@ Nada de aquí está comprometido.
 - **Competidores:** investigar qué hacen bien y mal otras apps de finanzas.
 
 ## Para la Fase 2, sin construir
-- **Demo pública:** se prueba sin registro, con datos inventados, separada de la base de datos real y se reinicia sola cada día. Al final muestra "¿Quieres usarla? Escríbeme", con enlace a mi LinkedIn. La app real sigue siendo solo por invitación (decisión 0003) y yo decido a quién invito.
+- **Demo pública:** se prueba sin registro, con datos inventados, separada de la base de datos real y se reinicia sola cada día. Al final muestra "¿Quieres usarla? Escríbeme", con enlace a [mi LinkedIn](https://www.linkedin.com/in/emiliovidal/). La app real sigue siendo solo por invitación (decisión 0003) y yo decido a quién invito.
 
 ## Por decidir
 - **Meses sin intereses:** ¿la compra cuenta completa el día que se hace o por mensualidad? Resolver antes de construir Tarjetas (1b).

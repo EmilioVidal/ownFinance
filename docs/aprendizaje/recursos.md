@@ -31,6 +31,7 @@ De 10 a 15 minutos, uno a la vez.
 | 4. Modelo de datos | [PG Exercises](https://pgexercises.com/) y [Accounting for Developers](https://www.moderntreasury.com/ebooks/accounting-for-developers) | Joins y agregaciones; la guía dura unos 18 minutos | Revisar la decisión 0001 y dibujar el modelo sin ayuda |
 | 5. Autenticación | [Web Security Academy](https://portswigger.net/web-security/all-materials) | Authentication y JWT attacks | Intentar los mismos ataques contra la API local |
 | 5. STRIDE | [OWASP Threat Modeling](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html) | Las 6 categorías y las 4 preguntas | Una amenaza por categoría en el login propio |
+| 5. Seguridad | [Developing Secure Software, LFD121](https://openssf.org/training/courses/) | 14 a 18 horas; certificado gratis válido por 2 años. Meta: marzo de 2027 | Ver Certificaciones |
 | 6. Cuentas y movimientos | Web Security Academy y [How to Scale a Ledger, parte V](https://moderntreasury.com/journal/how-to-scale-a-ledger-part-v) | Access control e IDOR; llaves de idempotencia | Pruebas de acceso ajeno y de envío duplicado |
 | 6. Concurrencia | [Race conditions](https://portswigger.net/web-security/race-conditions) y [aislamiento en PostgreSQL](https://www.postgresql.org/docs/current/transaction-iso.html) | Limit overrun; Read Committed y Serializable | Prueba con dos movimientos simultáneos: el saldo debe cuadrar |
 | 7. Estadísticas | PG Exercises | Agregaciones y fechas | Escribir a mano una consulta y comparar |
@@ -47,14 +48,19 @@ De 10 a 15 minutos, uno a la vez.
 | 2. Go | [A Tour of Go](https://go.dev/tour/) y [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests/) | El primero para sintaxis; el segundo para practicar |
 | 2. Terraform | Tutoriales oficiales: [Docker](https://developer.hashicorp.com/terraform/tutorials/docker-get-started), [State](https://developer.hashicorp.com/terraform/tutorials/state) y [OCI](https://developer.hashicorp.com/terraform/tutorials/oci-get-started) | En ese orden: el primero corre en la Mac, sin nube. Al final, guardar el estado con el [backend `oci`](https://developer.hashicorp.com/terraform/language/backend/oci), en un bucket privado y con versiones |
 | 2. Redis | [Get Started with Redis](https://university.redis.io/learningpath/14q8m6gilfwltm) | Gratis, pide cuenta. Tomar solo lo necesario para la cola y el rate limiting |
+| 2. OCI | [OCI Foundations y Architect Associate](https://blogs.oracle.com/oracleuniversity/oci-certification-learning-paths-and-exams-2026-updates-now-available) | Primero Foundations y después Architect. Curso y certificación gratis; es la nube del proyecto |
 | 4. Kubernetes (opcional) | [Introduction to Kubernetes, LFS158](https://training.linuxfoundation.org/cloud-containers/) y [iximiuz Labs](https://labs.iximiuz.com/) | El plan gratis de iximiuz da 1 hora diaria |
-| 2. OCI | [OCI Foundations y Architect Associate](https://blogs.oracle.com/oracleuniversity/oci-certification-learning-paths-and-exams-2026-updates-now-available) | Curso y certificación gratis; es la nube del proyecto |
-| 4. Seguridad | [Developing Secure Software, LFD121](https://openssf.org/training/courses/) | 14 a 18 horas; certificado gratis válido por 2 años |
 | 5. AWS | [Microcredenciales de AWS](https://skillbuilder.aws/certification/microcredentials) | Ver abajo |
 
 [Killercoda](https://killercoda.com/) queda como alternativa para Kubernetes: su página de precios dice que la cuenta gratis pide tarjeta para verificar, sin cobro.
 
 ## Certificaciones
+
+En este orden:
+1. **LFD121**, con el issue 5. Meta: marzo de 2027.
+2. **OCI Foundations**, en la Fase 2.
+3. **OCI Architect Associate**, después de Foundations.
+4. **AWS**, en la Fase 5.
 
 Las microcredenciales de AWS son gratis y prácticas: resolver problemas en una cuenta real con tiempo límite. Son exámenes, no cursos. Se sugieren más de seis meses de práctica, hay que esperar 25 días para repetir y vencen a los 12 meses. Detalle: https://cloudninja.pro/blog/aws-microcredentials-ranked
 

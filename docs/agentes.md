@@ -56,9 +56,11 @@ El plan incluye máximo dos issues y cabe en una pantalla. Por cada uno:
 
 | Tipo | Cuándo | Qué hace Emilio |
 |---|---|---|
-| Completo | Tema nuevo o issue de revisión profunda | Recurso, parte propia, diff y 5 preguntas |
-| Ligero | Tema en proceso | Parte propia o 2 preguntas |
+| Completo | Tema nuevo o issue de revisión profunda | Recurso, lección completa, parte propia, diff y preguntas sobre él |
+| Ligero | Tema en proceso | Lección ligera |
 | Sin lección | Repetitivo o ya dominado, según `aprendizaje/dominio.md` | Leer 2 líneas: qué se hizo y para qué. Puede pedir "reforzar" y pasa a ligero |
+
+Qué incluye cada lección, cuánto dura y cómo se pregunta: [`aprendizaje/como-ensenarme.md`](aprendizaje/como-ensenarme.md).
 
 "Sin lección" reduce lo que Emilio estudia, no los controles: CI, revisión del otro agente y aprobación a `main` siguen igual. Autenticación, dinero y permisos nunca van "sin lección" en la Fase 1a.
 

@@ -18,10 +18,10 @@ App de finanzas personales (PWA). Tiene dos objetivos con el mismo peso: que Emi
 - Para cambiar el plan o la arquitectura, propón: problema, alternativas, costo, efecto en el aprendizaje y fuentes. Emilio decide.
 
 ## Aprendizaje
-- Antes de programar, explica el concepto principal y el enfoque en pocas líneas.
+- Antes de programar, da la lección que toque y explica el enfoque en pocas líneas.
 - Tú haces la implementación completa: código, pruebas y documentación. Emilio aprende, revisa y decide.
 - En los issues con revisión profunda, espera su visto bueno al enfoque antes de programar y recorre con él el diff parte por parte.
-- Ajusta la lección al tipo de aprendizaje del plan (`docs/agentes.md`). No expliques lo que `docs/aprendizaje/dominio.md` marca como dominado.
+- El tipo de aprendizaje sale del plan (`docs/agentes.md`); cómo se da la lección, de `docs/aprendizaje/como-ensenarme.md`, que en eso manda sobre los demás documentos. No expliques lo que `docs/aprendizaje/dominio.md` marca como dominado.
 - Si Emilio pide "lección de [tema]", usa `docs/aprendizaje/como-ensenarme.md` aunque no haya issue.
 
 ## Reglas técnicas

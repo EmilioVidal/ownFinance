@@ -4,7 +4,7 @@ En orden. Un issue puede tomar varias sesiones; si toma más de tres, se divide.
 
 Los agentes implementan todo. Cambia cuánto revisa Emilio:
 
-- **Profunda:** aprueba el enfoque antes, recorre todo el diff, contesta las 5 preguntas y rehace una pieza pequeña sin IA.
+- **Profunda:** aprueba el enfoque antes, recorre todo el diff, contesta las preguntas sobre él y rehace una pieza pequeña sin IA.
 - **Normal:** los agentes pueden llevarlo hasta `staging`. Antes de pasarlo a `main`, Emilio prueba el resultado, lee el diff y contesta las preguntas que correspondan al tipo de aprendizaje.
 
 Todo entra por PR a `staging` (decisión 0004).
