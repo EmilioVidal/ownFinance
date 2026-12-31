@@ -7,6 +7,9 @@ Nada de aquí está comprometido.
 - **Registro con doble toque:** referencia https://www.instagram.com/reel/DcOiTp0xxTK/. El diseño está en `funcionalidades.md`, sección Registro rápido.
 - **Competidores:** investigar qué hacen bien y mal otras apps de finanzas.
 
+## Para la Fase 2, sin construir
+- **Demo pública:** se prueba sin registro, con datos inventados, separada de la base de datos real y se reinicia sola cada día. Al final muestra "¿Quieres usarla? Escríbeme", con enlace a mi LinkedIn. La app real sigue siendo solo por invitación (decisión 0003) y yo decido a quién invito.
+
 ## Por decidir
 - **Meses sin intereses:** ¿la compra cuenta completa el día que se hace o por mensualidad? Resolver antes de construir Tarjetas (1b).
 - **Movimientos entre divisas:** cómo registrar una transferencia de MXN a USD. Resolver antes de Multi-divisa (3).

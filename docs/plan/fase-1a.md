@@ -47,6 +47,7 @@ Concepto: autorización e idempotencia. Revisión: profunda.
 - [ ] Un usuario no puede ver ni modificar datos de otro
 - [ ] Comprar a crédito y pagar la tarjeta cuenta el gasto una sola vez
 - [ ] Enviar dos veces el mismo movimiento no lo duplica
+- [ ] Dos movimientos simultáneos sobre la misma cuenta dejan el saldo correcto
 
 ### 7. Estadísticas en la API
 Concepto: agregaciones en SQL. Revisión: profunda.

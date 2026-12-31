@@ -7,6 +7,7 @@ App de finanzas personales (PWA). Tiene dos objetivos con el mismo peso: que Emi
 - Comportamiento: `docs/producto/funcionalidades.md`
 - Tecnología: `docs/arquitectura/area-tecnica.md`
 - Decisiones tomadas: `docs/decisiones/`
+- Si vas a dar una lección: [`docs/aprendizaje/como-ensenarme.md`](docs/aprendizaje/como-ensenarme.md)
 - Si eres el orquestador o un revisor: `docs/agentes.md`
 - Si corres de noche o sin supervisión: `docs/turno-nocturno.md`
 
@@ -21,6 +22,7 @@ App de finanzas personales (PWA). Tiene dos objetivos con el mismo peso: que Emi
 - Tú haces la implementación completa: código, pruebas y documentación. Emilio aprende, revisa y decide.
 - En los issues con revisión profunda, espera su visto bueno al enfoque antes de programar y recorre con él el diff parte por parte.
 - Ajusta la lección al tipo de aprendizaje del plan (`docs/agentes.md`). No expliques lo que `docs/aprendizaje/dominio.md` marca como dominado.
+- Si Emilio pide "lección de [tema]", usa `docs/aprendizaje/como-ensenarme.md` aunque no haya issue.
 
 ## Reglas técnicas
 - El repo es público. Nunca escribas secretos, direcciones IP, detalles del servidor ni datos financieros reales en código, pruebas, logs o documentación.

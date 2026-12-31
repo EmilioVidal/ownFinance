@@ -12,6 +12,7 @@
 | `agentes.md` | ¿Qué agente hace cada cosa y cuándo se detiene? |
 | `turno-nocturno.md` | ¿Qué pueden hacer los agentes de noche? |
 | `investigacion/` | ¿Qué datos respaldan las decisiones? |
+| [`aprendizaje/como-ensenarme.md`](aprendizaje/como-ensenarme.md) | ¿Cómo me dan una lección los agentes? |
 | `aprendizaje/plantilla-concepto.md` | ¿De verdad entendí este concepto? |
 | `aprendizaje/dominio.md` | ¿Qué ya sé y no necesita lección? |
 | `aprendizaje/recursos.md` | ¿Qué curso o lectura toca en este issue? |

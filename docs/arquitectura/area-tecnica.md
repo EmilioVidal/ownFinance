@@ -24,6 +24,7 @@ Flujo de ramas y despliegue: decisión 0004.
 
 - CRUD de transacciones, tarjetas, plan de ahorro, inversiones (v1), multi-divisa, estadísticas
 - Autenticación y autorización (JWT)
+- **Propuesta, se confirma en el issue 3:** organizar el código por módulos (por ejemplo, cuentas o movimientos), cada uno con `routes` (recibe la petición), `service` (reglas de negocio) y `repository` (acceso a datos)
 
 **Microservicios: Go**
 
@@ -64,6 +65,8 @@ Flujo de ramas y despliegue: decisión 0004.
 
   **Capacidad:** desde junio de 2026 el Always Free de Ampere A1 es de 2 OCPU y 12 GB en total (antes 4 y 24). Hay que medir el consumo en la HP antes de decidir qué cabe; Prometheus, Grafana y Vault podrían quedarse solo en staging. Al terminar la prueba de OCI, exceder el límite puede deshabilitar las instancias. Fuentes: https://infoq.com/news/2026/07/oracle-cloud-free-tier-limits/ y https://docs.oracle.com/en-us/iaas/Content/FreeTier/resourceref.htm
 
+  **Instancias inactivas:** Oracle puede reclamar una instancia Always Free si durante 7 días la CPU (percentil 95) y la red se usan menos de 20%; en las A1, como la de este proyecto, también cuenta la memoria menor a 20%. **Pendiente antes de la Fase 2:** decidir cómo se maneja. Mínimo: respaldos fuera de OCI y poder reconstruir la instancia con Terraform. Fuente, consultada el 2026-12-31: https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm
+
   Nota técnica: el Always Free tier de OCI usa instancias ARM64 (Ampere). Las imágenes Docker (Go y Node.js) deben compilarse explícitamente para esa arquitectura, o usar builds multi-arch (docker buildx) si se quiere compatibilidad también con x86 para desarrollo local.
 
 **Dominio y exposición pública**
@@ -87,3 +90,5 @@ Flujo de ramas y despliegue: decisión 0004.
 ### Frontend
 
 React + TypeScript + Vite, empaquetado como Progressive Web App (vite-plugin-pwa) para instalación vía Safari en iOS sin pasar por App Store. Manifest, service worker y estrategias de cache offline como parte del aprendizaje, entendiendo las limitaciones específicas de iOS (push solo con la app instalada en pantalla de inicio, sin background sync, posible desalojo de cache por inactividad).
+
+**Propuesta, se confirma en el issue 8:** organizar el código por features: cada función de la app agrupa sus componentes, estado y llamadas a la API.
