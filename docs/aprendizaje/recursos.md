@@ -4,7 +4,9 @@ Consultado: 2026-12-30. Confirmar precio y vigencia antes de empezar.
 
 ## Reglas
 1. Máximo un curso activo y una lectura por issue. La práctica diaria de terminal va aparte.
-2. Se toma solo el módulo que sirve para el issue actual, no el curso completo. Excepción: LFD121 (ver Certificaciones).
+   - **Mientras LFD121 esté activo, es el único curso.** En los demás issues, solo lecturas cortas: de los recursos de la tabla se toma la página o sección que haga falta, no el curso ni el módulo.
+   - Los laboratorios necesarios para la parte práctica de un issue, como los de ataque a la API, cuentan como práctica, no como curso, y siguen el límite de 45 minutos.
+2. Se toma solo el módulo que sirve para el issue actual, no el curso completo. Excepción: LFD121 (ver [Certificaciones](#certificaciones)).
 3. Límite de 45 minutos antes de volver al proyecto.
 4. Cada recurso termina en algo aplicado: una prueba, un cambio, una decisión o un ataque simulado a la propia app.
 5. Los ejercicios se hacen sin agentes. Ese es su valor.
@@ -57,7 +59,7 @@ De 10 a 15 minutos, uno a la vez.
 ## Certificaciones
 
 En este orden:
-1. **LFD121**, completo, en partes de 30 a 45 minutos desde el issue 5. Meta: marzo de 2027. Si el issue 5 se retrasa, se mueve la meta: no se adelanta el curso ni se apura el issue.
+1. **LFD121**, completo, en partes de 30 a 45 minutos desde el issue 5. Meta: marzo de 2027. Si el issue 5 se retrasa, se mueve la meta: no se adelanta el curso ni se apura el issue. Mientras esté activo, los demás recursos siguen la [regla 1](#reglas).
 2. **OCI Foundations**, en la Fase 2.
 3. **OCI Architect Associate**, después de Foundations.
 4. **AWS**, en la Fase 5.
