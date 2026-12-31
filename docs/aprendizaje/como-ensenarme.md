@@ -13,6 +13,17 @@ Para los agentes. El tipo de aprendizaje (completo, ligero o sin lección) lo de
 
 La lección ligera usa solo los pasos 2, 6 y 7.
 
+## Lección sin issue
+Si Emilio pide "lección de [tema]", va completa si el tema es nuevo y ligera si ya lo vio, según `dominio.md`.
+
+## Además de la lección, en cada issue
+| Tipo | Parte propia | Preguntas sobre el diff |
+|---|---|---|
+| Completo | Sí | 3 |
+| Ligero | Sí, más pequeña | 1 |
+
+Estas preguntas son aparte de los repasos. En los issues de revisión profunda son obligatorias.
+
 ## Reglas
 - Una pregunta a la vez. Espera la respuesta antes de explicar.
 - Si falla, di qué parte está mal y por qué, y dale otro caso. No le des la razón por cortesía.
