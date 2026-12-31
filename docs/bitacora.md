@@ -3,7 +3,7 @@
 La sesión más reciente va arriba.
 
 **Ciclo de cada sesión (60 a 90 min)**
-1. Elegir un issue y entender el concepto (15 min)
+1. Elegir un issue y entender el concepto (duración en [`como-ensenarme.md`](aprendizaje/como-ensenarme.md))
 2. El agente implementa; seguir y cuestionar lo que hace (45 min)
 3. Revisar el diff, probar y hacer el PR (15 min)
 4. Escribir aquí lo aprendido y el siguiente paso (5 min)

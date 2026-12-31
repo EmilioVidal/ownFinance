@@ -24,9 +24,9 @@ Además de aprender, el proyecto sirve como portafolio y acompaña la preparaci�
 
 El objetivo no es solo terminar la app, sino poder explicar cada parte.
 
-1. Antes de implementar: tutor sobre un solo concepto, máximo 15 minutos.
+1. Antes de implementar: lección sobre un solo concepto, según [`como-ensenarme.md`](como-ensenarme.md).
 2. Antes de una decisión grande: "asume que este plan falló; dime por qué y qué notaría demasiado tarde".
-3. Antes del merge: 5 preguntas sobre el diff, contestadas sin ver el código.
+3. Antes del merge: preguntas sobre el diff, una a la vez y contestadas sin ver el código.
 4. Una vez por semana: rehacer sin IA una pieza pequeña, o romper algo a propósito y diagnosticarlo.
 5. Un curso o lectura por issue, según `recursos.md`.
 
